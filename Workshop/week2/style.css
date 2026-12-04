@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Verdana, sans-serif;
+  background-color: #fbf3e4;
+  color: #333;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+}
+
+img {
+  max-width: 100%;
+}
+
+video, audio {
+  width: 100%;
+}
+
+a {
+  color: #b5481f;
+}
+
+/* header */
+header {
+  background-color: #2f4f4f;
+  color: #fbf3e4;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+/* nav */
+nav {
+  display: flex;
+  flex-direction: column;
+  background-color: #3e6666;
+  border-bottom: 4px solid #e0a030;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 12px;
+  text-align: center;
+}
+
+nav a:hover {
+  background-color: #e0a030;
+  color: black;
+}
+
+/* main */
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 15px;
+}
+
+.content {
+  min-width: 0;
+}
+
+section {
+  background-color: white;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-left: 8px solid #e0a030;
+}
+
+h2 {
+  margin-top: 0;
+  color: #2f4f4f;
+}
+
+figure {
+  margin: 0;
+}
+
+figure img {
+  width: 100%;
+  max-width: 400px;
+}
+
+figcaption {
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* cards */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+
+article {
+  border: 2px dashed #b5481f;
+  padding: 10px;
+}
+
+article span {
+  background-color: #e0a030;
+  padding: 2px 8px;
+  font-size: 14px;
+}
+
+article:hover {
+  background-color: #fff0d9;
+}
+
+/* video and audio */
+.media-row {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.media-row div {
+  flex: 1;
+}
+
+/* aside */
+aside {
+  background-color: #2f4f4f;
+  color: white;
+  padding: 15px;
+}
+
+aside h2 {
+  color: #e0a030;
+}
+
+/* footer */
+footer {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+  background-color: #2f4f4f;
+  color: white;
+  padding: 20px;
+}
+
+footer a {
+  color: #e0a030;
+}
+
+/* tablet */
+@media (min-width: 768px) {
+  nav {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  footer {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+/* desktop */
+@media (min-width: 1200px) {
+  main {
+    grid-template-columns: 3fr 1fr;
+  }
+
+  .content {
+    grid-column: 1;
+  }
+
+  aside {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: start;
+  }
+
+  .media-row {
+    flex-direction: row;
+  }
+
+  footer {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+}
